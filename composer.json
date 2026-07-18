@@ -1,0 +1,38 @@
+{
+  "name": "da41b94c/bin-search-php",
+  "description": "A small, typed binary search implementation for PHP.",
+  "type": "library",
+  "keywords": [
+    "algorithm",
+    "binary-search",
+    "php",
+    "search"
+  ],
+  "license": "MIT",
+  "require": {
+    "php": ">=8.1"
+  },
+  "require-dev": {
+    "phpunit/phpunit": "^10.5"
+  },
+  "autoload": {
+    "psr-4": {
+      "NoviKey\\BinarySearch\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "NoviKey\\BinarySearch\\Tests\\": "tests/"
+    }
+  },
+  "scripts": {
+    "test": "phpunit",
+    "check": [
+      "composer validate --strict",
+      "@test"
+    ]
+  },
+  "config": {
+    "sort-packages": true
+  }
+}
